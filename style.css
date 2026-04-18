@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 60px;
+}
+
+.btn {
+    background: #06b6d4;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+nav {
+    background: #020617;
+    padding: 10px;
+}
+
+nav a {
+    color: #06b6d4;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+}
